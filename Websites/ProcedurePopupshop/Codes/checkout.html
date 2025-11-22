@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Checkout | ProcedurePopupshop</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="highlight-nav">
+    <h1 class="highlight-title">ProcedurePopupshop</h1>
+    <div class="nav-links">
+        <a href="homepage.html">Home</a>
+        <a href="cart.html">Cart</a>
+        <a href="index.html">Logout</a>
+    </div>
+</nav>
+
+<div class="checkout-container">
+    <h2>Checkout</h2>
+
+    <!-- Shipping Details -->
+    <div class="shipping-form">
+        <input type="text" id="shipName" placeholder="Full Name">
+        <input type="text" id="shipAddress" placeholder="Shipping Address">
+    </div>
+
+    <!-- Payment Details -->
+    <div class="payment-form">
+        <input type="text" id="cardNumber" placeholder="Card Number">
+        <input type="text" id="cardExpiry" placeholder="Expiry (MM/YY)">
+        <input type="text" id="cardCVV" placeholder="CVV">
+    </div>
+
+    <!-- Cart Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>Procedure</th>
+                <th>Price (JMD)</th>
+                <th>Quantity</th>
+                <th>Subtotal</th>
+            </tr>
+        </thead>
+        <tbody id="cart-items">
+            <!-- Items populated via JS -->
+        </tbody>
+    </table>
+
+    <!-- Totals -->
+    <p>Subtotal: JMD <span id="cart-subtotal">0</span></p>
+    <p>Tax: JMD <span id="cart-tax">60</span></p>
+    <p>Discount: 5% <span id="cart-discount">0</span></p>
+    <p>Final Total: JMD <span id="cart-final">0</span></p>
+
+    <button onclick="checkoutCart()">Confirm Purchase</button>
+</div>
+
+<script src="../script.js"></script>
+</body>
+</html>

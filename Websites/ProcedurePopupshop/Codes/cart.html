@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cart | ProcedurePopupshop</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="highlight-nav">
+    <h1 class="highlight-title">ProcedurePopupshop</h1>
+    <div class="nav-links">
+        <a href="homepage.html">Home</a>
+        <a href="cart.html">Cart</a>
+        <a href="index.html">Logout</a>
+    </div>
+</nav>
+
+<div class="checkout-container">
+    <h2>Your Cart</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Procedure</th>
+                <th>Price (JMD)</th>
+                <th>Quantity</th>
+                <th>Subtotal</th>
+            </tr>
+        </thead>
+        <tbody id="cart-items">
+            <!-- JS will populate cart items here -->
+        </tbody>
+    </table>
+
+    <p>Subtotal: JMD <span id="cart-subtotal">0</span></p>
+    <p>Tax: JMD <span id="cart-tax">60</span></p>
+    <p>Discount: 5% <span id="cart-discount">0</span></p>
+    <p>Final Total: JMD <span id="cart-final">0</span></p>
+
+    <button onclick="window.location.href='checkout.html'">Proceed to Checkout</button>
+    <button onclick="clearCart()">Clear Cart</button>
+</div>
+
+<script src="../script.js"></script>
+</body>
+</html>
